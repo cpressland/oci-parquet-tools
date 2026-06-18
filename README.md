@@ -9,7 +9,7 @@ The `Containerfile` downloads a pinned release of `parquet-tools` from Maven Cen
 The image is built via GitHub Actions and published to the GitHub Container Registry at:
 
 ```
-ghcr.io/cpressland/oci-parquet-tools:latest
+ghcr.io/thredd-platform/oci-parquet-tools:latest
 ```
 
 ## Usage
@@ -17,7 +17,7 @@ ghcr.io/cpressland/oci-parquet-tools:latest
 Copy the binaries into your devcontainer image:
 
 ```dockerfile
-COPY --from=ghcr.io/cpressland/oci-parquet-tools:latest / /
+COPY --from=ghcr.io/thredd-platform/oci-parquet-tools:latest / /
 ```
 
 ## Version updates
